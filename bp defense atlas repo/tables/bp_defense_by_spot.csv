@@ -1,0 +1,53 @@
+Spot,systems,genomes,types,top
+spot_1,167,80,18,"Aristaios 37, Taranis 36, Thoeris 36"
+spot_29,137,95,22,"RosmerTA 26, RM_Type_I 25, Panchino_gp28 23"
+spot_28,107,83,8,"AbiE 80, Paris 19, DS-20 2"
+spot_16,69,63,5,"SanaTA 54, AbiE 8, 6A_MBL 5"
+spot_6,55,38,18,"RM_Type_II 11, RM_Type_I 9, PD-Lambda-5 6"
+spot_25,50,36,16,"ApsAB 13, RM_Type_I 10, gcu24 6"
+spot_9,50,30,14,"Lamassu-Fam 12, dCTPdeaminase 8, Gabija 6"
+spot_27,49,35,13,"Gabija 14, RM_Type_I 10, PrrC 5"
+spot_38,38,30,10,"RM_Type_I 22, Lamassu-Fam 3, dCTPdeaminase 3"
+spot_3,36,28,6,"AbiE 19, Lugos 11, PD-Lambda-5 3"
+spot_0,36,13,19,"Avs 4, Gabija 3, Armada 3"
+spot_70,33,25,10,"RM_Type_I 9, PD-T4-1 7, McrBC 3"
+spot_97,26,19,3,"Prometheus 19, Zorya 4, RloC 3"
+spot_85,25,11,10,"Lamassu-Fam 4, RM_Type_I 4, Avs 4"
+spot_11,23,23,2,"Aristaios 20, Avs 3"
+spot_122,20,9,3,"McrBC 9, RM_Type_I 9, Avs 2"
+spot_61,19,18,4,"Retron 12, Lugos 4, DS-6 2"
+spot_141,17,4,11,"Rhea 3, Lamassu-Fam 2, Armada 2"
+spot_76,17,17,3,"DRT 9, DUF262_Shlafen 5, Retron 3"
+spot_57,14,6,6,"DS-12B 4, Kongming 4, Olokun 3"
+spot_36,13,12,7,"EcoKMcrA 5, RosmerTA 3, PD-T4-7 1"
+spot_52,12,10,5,"RM_Type_I 4, RloC 4, McrBC 2"
+spot_69,10,8,6,"RM_Type_IIG 5, RM_Type_I 1, Aristaios 1"
+spot_146,10,6,5,"AbiE 3, Lamassu-Fam 2, RM_Type_I 2"
+spot_189,8,4,2,"RloC 4, Prometheus 4"
+spot_94,7,7,2,"RM_Type_II 5, RosmerTA 2"
+spot_64,7,4,7,"RM_Type_IIG 1, CBASS 1, Sucellos 1"
+spot_13,5,5,3,"RM_Type_II 2, PhiR47_GevAT 2, ShosTA 1"
+spot_175,4,1,4,"Armada 1, RM_Type_IIG 1, VcaM4I 1"
+spot_117,3,3,2,"DUF262_Shlafen 2, DRT 1"
+spot_17,3,3,1,Aristaios 3
+spot_136,3,1,3,"mEp332_T2SS_GspM 1, PD-Lambda-5 1, Aristaios 1"
+spot_195,3,1,3,"Lamassu-Fam 1, RM_Type_I 1, Hypnos 1"
+spot_51,3,2,3,"pAgo 1, Taranis 1, RM_Type_I 1"
+spot_147,3,3,2,"RM_Type_II 2, mEp332_T2SS_GspM 1"
+spot_166,2,1,2,"pAgo 1, Taranis 1"
+spot_98,2,2,2,"DISARM 1, RM_Type_I 1"
+spot_93,2,2,2,"Gabija 1, RosmerTA 1"
+spot_86,2,1,2,"DS-20 1, RM_Type_I 1"
+spot_143,2,1,2,"Avs 1, Bil 1"
+spot_140,2,1,2,"McrBC 1, RM_Type_I 1"
+spot_128,2,2,1,Aristaios 2
+spot_62,2,1,2,"RosmerTA 1, RM_Type_IIG 1"
+spot_105,1,1,1,SanaTA 1
+spot_151,1,1,1,SanaTA 1
+spot_113,1,1,1,HEC-01 1
+spot_190,1,1,1,AbiE 1
+spot_184,1,1,1,Prometheus 1
+spot_45,1,1,1,Mokosh 1
+spot_90,1,1,1,DS-14 1
+spot_91,1,1,1,PD-T7-2 1
+spot_95,1,1,1,GAPS1 1

@@ -1,0 +1,228 @@
+No.,Accession,In the 153-genome main set,In the 125-genome sensitivity set,ANI cluster at 99.99% (number),Genome kept for that cluster (99.99%),Assembly level,Scaffolds in assembly,Strain (BioSample),Country (from BioSample),Region (used in this study),"Geographic location (BioSample, as submitted)",Collection date (BioSample),Host (BioSample),Isolation source (BioSample),Submitter
+1,GCA_036870995.1,yes,yes,106,GCA_036870995.1,Chromosome,2,BP169,China,East Asia,China:Sanya,2020-11,Homo sapiens,clinical,Sanya people's hospital
+2,GCA_038448705.1,yes,no,2,GCA_038448705.1,Chromosome,2,SiteE-6D,Ghana,Africa,Ghana: Ashanti Region,2021-01,not applicable,environmental soil,Naval Medical Research Command
+3,GCA_055387565.1,yes,no,93,GCA_055387565.1,Complete Genome,2,GTC 3P0021,USA,Americas,USA,1980,Homo sapiens,missing,"Genome Information Research Center, Research Institute for Microbial Diseases, Osaka University"
+4,GCA_964417475.2,yes,yes,8,GCA_964417475.2,Complete Genome,2,,Guadeloupe,Americas,Guadeloupe,2022-11,not applicable,soil,"Bacterial Zoonosis Unit, Animal Health Laboratory, Anses"
+5,GCA_965199415.1,yes,yes,85,GCA_965199415.1,Complete Genome,2,21-7286_7 R#1,New Caledonia,Oceania,New Caledonia,2021-04-14,Homo sapiens,Blood culture,"Bacterial Zoonosis Unit, Animal Health Laboratory, Anses"
+6,GCA_980298765.1,yes,yes,119,GCA_980298765.1,Complete Genome,2,IHUMIBP5,Philippines,Southeast Asia,Philippines,2025,Homo sapiens,blood,IHU - Mediterranee Infection
+7,GCF_000011545.1,yes,yes,138,GCF_000011545.1,Complete Genome,2,,Unknown,Unknown,,1996,,,Sanger Institute
+8,GCF_000012785.1,yes,yes,91,GCF_000012785.1,Complete Genome,2,1710b,Unknown,Unknown,,,,,TIGR
+9,GCF_000015905.1,yes,yes,31,GCF_000015905.1,Complete Genome,2,668,Unknown,Unknown,,,,,TIGR
+10,GCF_000015925.1,yes,yes,51,GCF_000015925.1,Complete Genome,2,1106a,Unknown,Unknown,,,,,TIGR
+11,GCF_000182585.2,yes,yes,49,GCF_000182585.2,Chromosome,2,MSHR346,Australia,Oceania,Australia,1995,,"sputum of a melioidosis patient admitted to Royal Darwin Hospital, Northern Territory, Australia",Los Alamos National Laboratory
+12,GCF_000193455.1,yes,no,92,GCF_000193455.1,Chromosome,40,1710a,Unknown,Unknown,,,,,TIGR
+13,GCF_000193475.1,yes,no,52,GCF_000193475.1,Chromosome,84,1106b,Thailand,Southeast Asia,Thailand: Bangkok,1996,Homo sapiens,pus aspirated from liver abscess,TIGR
+14,GCF_000195145.1,yes,no,59,GCF_000195145.1,Chromosome,2,Bp22,Unknown,Unknown,,,,,Genome Institute of Singapore
+15,GCF_000260515.1,yes,yes,114,GCF_000260515.1,Complete Genome,2,1026b,Thailand,Southeast Asia,Thailand,1993,Homo sapiens,blood of patient with septicemic melioidosis,University of Washington
+16,GCF_000294635.1,yes,yes,55,GCF_000294635.1,Complete Genome,2,BPC006,China,East Asia,"China: Baoting Town, Hainan",2008-01,Homo sapiens,blood from patient with type I diabetes and multiple abcesses,"Department of Clinical Microbiology and Immunology, College of Medical Laboratory, National Engineer Research Center for Immunization Products, Third Military Medical University, Chongqing, China."
+17,GCF_000439695.1,yes,yes,42,GCF_000439695.1,Complete Genome,2,,Australia,Oceania,Australia: Northern Territory,1994,Homo sapiens,autopsy brain sample,Los Alamos National Laboratory
+18,GCF_000494855.1,yes,yes,44,GCF_000494855.1,Complete Genome,2,NCTC 13179,Australia,Oceania,Australia,,Homo sapiens,skin ulcer,Los Alamos National Laboratory
+19,GCF_000511895.1,yes,yes,126,GCF_000511895.1,Complete Genome,2,NCTC 13178,Australia,Oceania,Australia,missing,Homo sapiens,post mortem brain,Los Alamos National Laboratory
+20,GCF_000511915.1,yes,yes,152,GCF_000511915.1,Complete Genome,2,NAU20B-16,Australia,Oceania,Australia,2006,missing,soil,Los Alamos National Laboratory
+21,GCF_000755765.1,yes,no,41,GCF_000755765.1,Complete Genome,2,BDP,Australia,Oceania,"Australia: Darwin, Northern Territory",1994-04-29,Homo sapiens,brain,Los Alamos National Laboratory
+22,GCF_000755825.1,yes,yes,71,GCF_000755825.1,Complete Genome,2,BSR,Unknown,Unknown,missing,missing,,missing,Los Alamos National Laboratory
+23,GCF_000755905.1,yes,yes,67,GCF_000755905.1,Complete Genome,2,HBPUB10303a,Unknown,Unknown,missing,2011-01-05,,tracheal suction,Los Alamos National Laboratory
+24,GCF_000755925.1,yes,yes,72,GCF_000755925.1,Complete Genome,2,HBPUB10134a,Unknown,Unknown,missing,2010-09-12,,Tracheal suction,Los Alamos National Laboratory
+25,GCF_000755945.1,yes,yes,62,GCF_000755945.1,Complete Genome,2,MSHR5858,Australia,Oceania,Australia,2011-01-01,Homo sapiens,sputum,Los Alamos National Laboratory
+26,GCF_000755965.1,yes,yes,36,GCF_000755965.1,Complete Genome,2,MSHR5848,Australia,Oceania,Australia,2011-01-01,Homo sapiens,sputum,Los Alamos National Laboratory
+27,GCF_000756165.1,yes,yes,50,GCF_000756165.1,Complete Genome,2,MSHR1655,Unknown,Unknown,missing,missing,,missing,Los Alamos National Laboratory
+28,GCF_000756185.1,yes,yes,115,GCF_000756185.1,Complete Genome,2,576,Thailand,Southeast Asia,Thailand,missing,,missing,Los Alamos National Laboratory
+29,GCF_000757015.2,yes,yes,73,GCF_000757015.2,Complete Genome,2,PHLS 112,Thailand,Southeast Asia,Thailand,missing,,missing,Los Alamos National Laboratory
+30,GCF_000757035.2,yes,yes,78,GCF_000757035.2,Complete Genome,2,Pasteur 52237,Viet Nam,Southeast Asia,Viet Nam,missing,,missing,Los Alamos National Laboratory
+31,GCF_000764575.1,yes,yes,39,GCF_000764575.1,Complete Genome,2,NAU35A-3,Australia,Oceania,Australia,2006,,soil,Los Alamos National Laboratory
+32,GCF_000770395.1,yes,yes,37,GCF_000770395.1,Complete Genome,2,MSHR62,Australia,Oceania,Australia,missing,Homo sapiens,clinical isolate,Los Alamos National Laboratory
+33,GCF_000770415.1,yes,no,38,GCF_000770415.1,Chromosome,2,MSHR2243,Australia,Oceania,Australia,missing,Homo sapiens,clinical isolate,Los Alamos National Laboratory
+34,GCF_000770435.1,yes,yes,125,GCF_000770435.1,Chromosome,2,MSHR1153,Australia,Oceania,Australia,missing,Homo sapiens,clinical isolate,Los Alamos National Laboratory
+35,GCF_000770455.1,yes,yes,121,GCF_000770455.1,Complete Genome,2,B03,Papua New Guinea,Oceania,Papua New Guinea: record deposited as Australia,missing,,environmental sample,Los Alamos National Laboratory
+36,GCF_000770475.1,yes,yes,34,GCF_000770475.1,Chromosome,2,MSHR3965,Australia,Oceania,Australia,missing,,environmental sample,Los Alamos National Laboratory
+37,GCF_000770495.1,yes,yes,153,GCF_000770495.1,Complete Genome,2,TSV 48,Australia,Oceania,Australia,missing,,environmental sample,Los Alamos National Laboratory
+38,GCF_000770515.1,yes,yes,89,GCF_000770515.1,Complete Genome,2,K42,Papua New Guinea,Oceania,Papua New Guinea: record deposited as Australia,missing,,environmental sample,Los Alamos National Laboratory
+39,GCF_000770565.1,yes,yes,47,GCF_000770565.1,Complete Genome,4,TSV202,Australia,Oceania,Australia,missing,,environmental sample,Los Alamos National Laboratory
+40,GCF_000775165.1,yes,no,45,GCF_000775165.1,Chromosome,2,MSHR435,Australia,Oceania,Australia,missing,Homo sapiens,clinical isolate,Los Alamos National Laboratory
+41,GCF_000953095.1,yes,yes,79,GCF_000953095.1,Complete Genome,2,C1,Thailand,Southeast Asia,Thailand,2006-07-17,Homo sapiens,pus,SC
+42,GCF_000954175.1,yes,yes,77,GCF_000954175.1,Complete Genome,2,vgh07,Taiwan,East Asia,"Taiwan: Kaohsiung Veterans General Hospital, Kaohsiung",1996,Homo sapiens,blood,National Kaohsiung Normal University
+43,GCF_000959185.1,yes,yes,30,GCF_000959185.1,Complete Genome,2,MSHR840,Australia,Oceania,Australia: Ipswitch,1999,,Human Brain Tissue,Los Alamos National Laboratory
+44,GCF_000959205.1,yes,yes,46,GCF_000959205.1,Complete Genome,2,MSHR491,Australia,Oceania,Australia: Northern Territory,1997,,community water supply storage tank,Los Alamos National Laboratory
+45,GCF_000959225.1,yes,yes,40,GCF_000959225.1,Complete Genome,2,MSHR2543,Australia,Oceania,Australia,missing,,missing,Los Alamos National Laboratory
+46,GCF_000959265.1,yes,yes,16,GCF_000959265.1,Complete Genome,2,7894,Ecuador,Americas,Ecuador,1962,,Human clinical,Los Alamos National Laboratory
+47,GCF_000959345.1,yes,yes,118,GCF_000959345.1,Complete Genome,2,PB08298010,USA,Americas,USA: Arizona,2008,,Human Clinical,Los Alamos National Laboratory
+48,GCF_000970935.1,yes,yes,48,GCF_000970935.1,Chromosome,2,MSHR1328,Australia,Oceania,Australia,2001,Homo sapiens,sputum,Los Alamos National Laboratory
+49,GCF_000970955.1,yes,yes,35,GCF_000970955.1,Chromosome,2,MSHR1079,Australia,Oceania,Australia,2001,Homo sapiens,lymph node,Los Alamos National Laboratory
+50,GCF_001275585.1,yes,yes,63,GCF_001275585.1,Chromosome,2,350105,China,East Asia,China:Hainan,1976-01-01,Homo sapiens,water,Beijing Institute of Microbiology and Epidemiology
+51,GCF_001277875.1,yes,yes,117,GCF_001277875.1,Complete Genome,2,vgh16R,Taiwan,East Asia,Taiwan,2001,Homo sapiens,blood,National Kaohsiung Normal University
+52,GCF_001277975.1,yes,yes,74,GCF_001277975.1,Complete Genome,2,982,Malaysia,Southeast Asia,Malaysia: Pahang,2015-03-21,Homo sapiens,Pus,University of Malaya
+53,GCF_001318245.1,yes,yes,28,GCF_001318245.1,Complete Genome,2,Bp1651,USA,Americas,USA,missing,Homo sapiens,sputum,Centers for Disease Control and Prevention
+54,GCF_001695715.1,yes,yes,116,GCF_001695715.1,Complete Genome,2,M1,Malaysia,Southeast Asia,Malaysia,2015,Homo sapiens,,University of Malaya
+55,GCF_001885195.1,yes,yes,6,GCF_001885195.1,Complete Genome,2,VB976100,Czech Republic,Other,Czech Republic: Prague,2014,Jguana,pus of abscess,"Friedrich Loeffler Institut, Federal Research Institute for Animal Health"
+56,GCF_001975065.1,yes,yes,124,GCF_001975065.1,Complete Genome,2,MSHR7929,Australia,Oceania,Australia: Northern Territory,2013,Homo sapiens,blood,Menzies School of Health Research
+57,GCF_001975085.1,yes,yes,120,GCF_001975085.1,Complete Genome,2,MSHR6755,Australia,Oceania,Australia: Northern Territory,2012,Homo sapiens,blood,Menzies School of Health Research
+58,GCF_001980585.2,yes,yes,105,GCF_001980585.2,Complete Genome,2,MSHR5089,Malaysia,Southeast Asia,Malaysia,missing,Homo sapiens,missing,Northern Arizona University
+59,GCF_002110925.1,yes,yes,22,GCF_002110925.1,Chromosome,2,2002721684,USA,Americas,USA: Texas,2004,Homo sapiens,clinical,Centers for Disease Control and Prevention
+60,GCF_002110945.1,yes,yes,23,GCF_002110945.1,Complete Genome,2,2008724734,USA,Americas,USA: California ex Mexico,2009,Homo sapiens,clinical,Centers for Disease Control and Prevention
+61,GCF_002110965.1,yes,yes,11,GCF_002110965.1,Complete Genome,2,2011756295,USA,Americas,USA: Florida ex Trinidad,2012,Homo sapiens,clinical,Centers for Disease Control and Prevention
+62,GCF_002111005.1,yes,no,5,GCF_002111005.1,Complete Genome,2,2013746878,USA,Americas,USA: Rhode Island ex Guatemala,2013,Homo sapiens,clinical,Centers for Disease Control and Prevention
+63,GCF_002111025.1,yes,no,10,GCF_002111025.1,Complete Genome,2,2013833055,USA,Americas,USA: Puerto Rico,2013,missing,soil,Centers for Disease Control and Prevention
+64,GCF_002111045.1,yes,yes,15,GCF_002111045.1,Complete Genome,2,3000015237,USA,Americas,USA: California ex Mexico,2014,Homo sapiens,clinical,Centers for Disease Control and Prevention
+65,GCF_002111065.1,yes,yes,12,GCF_002111065.1,Chromosome,2,2002721100,USA,Americas,USA: Puerto Rico,1982,Homo sapiens,clinical,Centers for Disease Control and Prevention
+66,GCF_002111105.1,yes,yes,21,GCF_002111105.1,Complete Genome,2,2002734728,USA,Americas,USA: California,2007,Iguana iguana,clinical,Centers for Disease Control and Prevention
+67,GCF_002111125.1,yes,yes,17,GCF_002111125.1,Complete Genome,3,2008724860,USA,Americas,USA: New York ex Aruba,2010,Homo sapiens,clinical,Centers for Disease Control and Prevention
+68,GCF_002111145.1,yes,yes,24,GCF_002111145.1,Complete Genome,2,2010007509,USA,Americas,USA: Arizona ex Costa Rica,2009,Homo sapiens,clinical,Centers for Disease Control and Prevention
+69,GCF_002111165.1,yes,yes,9,GCF_002111165.1,Complete Genome,2,2011756189,Switzerland,Other,Switzerland: ex Martinique,2010,Homo sapiens,clinical,Centers for Disease Control and Prevention
+70,GCF_002111185.1,yes,yes,19,GCF_002111185.1,Chromosome,3,2013746776,USA,Americas,USA: California ex Mexico,2013,Homo sapiens,clinical,Centers for Disease Control and Prevention
+71,GCF_002111225.1,yes,yes,135,GCF_002111225.1,Complete Genome,2,2013746811,USA,Americas,USA: Ohio,2013,Homo sapiens,clinical,Centers for Disease Control and Prevention
+72,GCF_002111285.1,yes,yes,25,GCF_002111285.1,Complete Genome,2,3000047530,USA,Americas,USA: Illinois ex Mexico,2014,Homo sapiens,clinical,Centers for Disease Control and Prevention
+73,GCF_002111305.1,yes,no,7,GCF_002111305.1,Complete Genome,2,3000465972,USA,Americas,USA: Georgia ex Panama and Peru,2015,Homo sapiens,clinical,Centers for Disease Control and Prevention
+74,GCF_002111325.1,yes,yes,27,GCF_002111325.1,Complete Genome,2,2002721123,USA,Americas,USA: Puerto Rico,1998,Homo sapiens,clinical,Centers for Disease Control and Prevention
+75,GCF_002111345.1,yes,yes,18,GCF_002111345.1,Complete Genome,2,2002721171,Venezuela,Americas,Venezuela,1976,Homo sapiens,clinical,Centers for Disease Control and Prevention
+76,GCF_002111365.1,yes,yes,149,GCF_002111365.1,Complete Genome,2,2008724758,USA,Americas,USA: California,2010,Homo sapiens,clinical,Centers for Disease Control and Prevention
+77,GCF_002111385.1,yes,yes,26,GCF_002111385.1,Complete Genome,2,3000015486,USA,Americas,USA: Texas ex Mexico,2015,Homo sapiens,clinical,Centers for Disease Control and Prevention
+78,GCF_002860065.1,yes,yes,56,GCF_002860065.1,Complete Genome,2,14M0960418,Hong Kong,East Asia,Hong Kong,2014-01-01,Homo sapiens,blood culture,The University of Hong Kong
+79,GCF_003445415.1,yes,yes,69,GCF_003445415.1,Complete Genome,2,BEK,Pakistan,South Asia,Pakistan,missing,,missing,Los Alamos National Laboratory
+80,GCF_003547015.1,yes,yes,60,GCF_003547015.1,Complete Genome,2,R15,Malaysia,Southeast Asia,Malaysia,2005,Homo sapiens,"Institute for Medical Research, Kuala Lumpur",Universiti Kebangsaan Malaysia
+81,GCF_003547035.1,yes,yes,57,GCF_003547035.1,Complete Genome,2,D286,Malaysia,Southeast Asia,Malaysia,1986,Homo sapiens,clinical,Universiti Kebangsaan Malaysia
+82,GCF_003547055.1,yes,no,58,GCF_003547055.1,Complete Genome,2,PMC2000,Malaysia,Southeast Asia,Malaysia,2000,Homo sapiens,"Institute for Medical Research, Kuala Lumpur",Universiti Kebangsaan Malaysia
+83,GCF_003606245.1,yes,yes,107,GCF_003606245.1,Complete Genome,2,BPHN1,China,East Asia,China,2016-09-01,Capra hircus,,Hainan University
+84,GCF_003798245.1,yes,yes,108,GCF_003798245.1,Complete Genome,2,FDAARGOS_593,Unknown,Unknown,missing,missing,UCC strain,UCC isolate,US Food and Drug Administration
+85,GCF_003798265.1,yes,yes,136,GCF_003798265.1,Complete Genome,2,FDAARGOS_592,Thailand,Southeast Asia,Thailand: Ubon Ratchathani,missing,Homo sapiens,UCC isolate,US Food and Drug Administration
+86,GCF_003798365.1,yes,yes,80,GCF_003798365.1,Complete Genome,2,FDAARGOS_594,Thailand,Southeast Asia,Thailand: Ubon Ratchathani,missing,UCC strain,UCC isolate,US Food and Drug Administration
+87,GCF_003852635.1,yes,yes,43,GCF_003852635.1,Chromosome,2,FDAARGOS_591,Unknown,Unknown,missing,missing,UCC strain,UCC Isolate,US Food and Drug Administration
+88,GCF_004323015.1,yes,yes,143,GCF_004323015.1,Complete Genome,2,BPs110,Sri Lanka,South Asia,Sri Lanka: Batticaloae,2015,Homo sapiens,blood from melioidosis patient,General Sir John Kotelawala Defence Uinversity
+89,GCF_004323035.1,yes,yes,144,GCF_004323035.1,Complete Genome,2,BPs111,Sri Lanka,South Asia,Sri Lanka: Batticaloae,2015,Homo sapiens,blood from melioidosis patient,General Sir John Kotelawala Defence Uinversity
+90,GCF_004348055.1,yes,yes,145,GCF_004348055.1,Complete Genome,2,BPs115,Sri Lanka,South Asia,Sri Lanka: Batticaloae,2015,Homo sapiens,blood from Melioidosis patient,General Sir John Kotelawala Defence Uinversity
+91,GCF_004348075.1,yes,yes,147,GCF_004348075.1,Complete Genome,2,BPs116,Sri Lanka,South Asia,Sri Lanka: Batticaloae,2015,Homo sapiens,blood from Melioidosis patient,General Sir John Kotelawala Defence Uinversity
+92,GCF_004367665.1,yes,yes,140,GCF_004367665.1,Complete Genome,2,BPs114,Sri Lanka,South Asia,Sri Lanka: Batticaloae,2015,Homo sapiens,blood from a melioidosis patient,General Sir John Kotelawala Defence Uinversity
+93,GCF_004367685.1,yes,yes,146,GCF_004367685.1,Complete Genome,2,BPs123,Sri Lanka,South Asia,Sri Lanka: Batticaloae,2015,Homo sapiens,blood and joint fluid of melioidosis patient,General Sir John Kotelawala Defence Uinversity
+94,GCF_004367705.1,yes,yes,148,GCF_004367705.1,Complete Genome,2,BPs112,Sri Lanka,South Asia,Sri Lanka: Batticaloae,2015,Homo sapiens,blood,General Sir John Kotelawala Defence Uinversity
+95,GCF_004367725.1,yes,no,141,GCF_004367725.1,Complete Genome,2,BPs133,Sri Lanka,South Asia,Sri Lanka: Batticaloa,2015,Homo sapiens,blood,General Sir John Kotelawala Defence Uinversity
+96,GCF_004526325.1,yes,no,142,GCF_004526325.1,Complete Genome,2,BPs122,Sri Lanka,South Asia,Sri Lanka: Batticaloa,2015,Homo sapiens,blood from Melioidosis patient,General Sir John Kotelawala Defence Uinversity
+97,GCF_004842085.1,yes,yes,76,GCF_004842085.1,Complete Genome,2,HNBP001,China,East Asia,"China:Hainan,Wenchang",2018-01-02,Homo sapiens,,"Key Laboratory of Tropical Biomedicine,and School of Tropical Medicine and Laboratory Medicine"
+98,GCF_005853645.1,yes,yes,131,GCF_005853645.1,Complete Genome,2,VB3253,India,South Asia,India,2019,Homo sapiens,Blood aspirate,"Christian Medical college, Vellore"
+99,GCF_005862325.1,yes,yes,128,GCF_005862325.1,Complete Genome,2,VB2514,India,South Asia,India: Vellore,2019,Homo sapiens,Blood aspirate,Christian Medical College
+100,GCF_006542565.1,yes,yes,13,GCF_006542565.1,Chromosome,2,InDRE_1Son2018,Mexico,Americas,Mexico: Huasabas,2018-09-21,Homo sapiens,Blood culture,InDRE
+101,GCF_006542585.1,yes,no,14,GCF_006542585.1,Chromosome,2,InDRE_2Son2018,Mexico,Americas,Mexico:Huasabas,2018-09-21,Homo sapiens,Blood culture,InDRE
+102,GCF_008728255.1,yes,yes,109,GCF_008728255.1,Complete Genome,2,Yap6,Micronesia,Oceania,Micronesia: Yap,2015,Homo sapiens,sputum,Centers for Disease Control and Prevention - Zoonoses and Select Agent Laboratory
+103,GCF_016864355.1,yes,yes,129,GCF_016864355.1,Complete Genome,2,VB29710,India,South Asia,India,2020,Homo sapiens,blood,Christian Medical College
+104,GCF_017378155.1,yes,yes,132,GCF_017378155.1,Complete Genome,3,VBM21822,India,South Asia,India,2020,Homo sapiens,blood,Christian Medical College
+105,GCF_017378195.1,yes,yes,127,GCF_017378195.1,Complete Genome,2,VBM21885,India,South Asia,India,2020,Homo sapiens,blood,Christian Medical College
+106,GCF_017378235.1,yes,yes,150,GCF_017378235.1,Complete Genome,3,VBM23831,India,South Asia,India,2020,Homo sapiens,blood,Christian Medical College
+107,GCF_017378275.1,yes,yes,112,GCF_017378275.1,Complete Genome,2,VBP399,India,South Asia,India,2020,Homo sapiens,blood,Christian Medical College
+108,GCF_017378315.2,yes,yes,134,GCF_017378315.2,Complete Genome,2,VBP364,India,South Asia,India,2020,Homo sapiens,blood,Christian Medical College
+109,GCF_017378435.1,yes,yes,130,GCF_017378435.1,Complete Genome,2,VBP23831,India,South Asia,India,2020,Homo sapiens,blood,Christian Medical College
+110,GCF_018228345.1,yes,no,99,GCF_018228345.1,Complete Genome,3,WC19,Singapore,Southeast Asia,Singapore,2019-02-28,,soil,Nanyang Technological University
+111,GCF_018228385.1,yes,no,96,GCF_018228385.1,Complete Genome,3,BD5,Singapore,Southeast Asia,Singapore,2019-03-06,,water,Nanyang Technological University
+112,GCF_018228565.1,yes,no,97,GCF_018228565.1,Complete Genome,3,AW17-23,Singapore,Southeast Asia,Singapore,2019-05-29,,soil,Nanyang Technological University
+113,GCF_030297195.1,yes,yes,98,GCF_030297195.1,Complete Genome,2,GTC3P0019,Singapore,Southeast Asia,Singapore,1935,,Monkey,"Department of Molecular Bacteriology, Research Institute for Microbial Diseases, Osaka University"
+114,GCF_030297215.1,yes,yes,94,GCF_030297215.1,Complete Genome,2,GTC3P0050,Unknown,Unknown,not applicable,missing,,,"Department of Molecular Bacteriology, Research Institute for Microbial Diseases, Osaka University"
+115,GCF_030297235.1,yes,no,95,GCF_030297235.1,Complete Genome,2,GTC3P0054,Unknown,Unknown,not applicable,missing,Rattus norvegicus,,"Department of Molecular Bacteriology, Research Institute for Microbial Diseases, Osaka University"
+116,GCF_030297275.1,yes,yes,61,GCF_030297275.1,Complete Genome,2,Kanagawa,Japan,East Asia,Japan,2010,Homo sapiens,,"Department of Molecular Bacteriology, Research Institute for Microbial Diseases, Osaka University"
+117,GCF_030297295.1,yes,yes,65,GCF_030297295.1,Complete Genome,2,Tokushima,Japan,East Asia,Japan,2013,Homo sapiens,,"Department of Molecular Bacteriology, Research Institute for Microbial Diseases, Osaka University"
+118,GCF_030297335.1,yes,no,64,GCF_030297335.1,Complete Genome,2,KM390,Unknown,Unknown,not applicable,missing,,,"Department of Molecular Bacteriology, Research Institute for Microbial Diseases, Osaka University"
+119,GCF_038447715.1,yes,yes,1,GCF_038447715.1,Chromosome,2,SiteD-10J,Ghana,Africa,Ghana: Ashanti Region,2021-01,not applicable,environmental soil,Naval Medical Research Command
+120,GCF_038448065.1,yes,yes,3,GCF_038448065.1,Chromosome,2,SiteA-10J,Ghana,Africa,Ghana: Ashanti Region,2021-01,not applicable,environmental soil,Naval Medical Research Command
+121,GCF_038448955.1,yes,yes,20,GCF_038448955.1,Chromosome,2,SiteC-5E,Ghana,Africa,Ghana: Ashanti Region,2021-01,not applicable,environmental soil,Naval Medical Research Command
+122,GCF_038983115.1,yes,yes,68,GCF_038983115.1,Complete Genome,2,SCBP007,Thailand,Southeast Asia,Thailand: Bangkok,2020-07-17,Homo sapiens,urine,Chulalongkorn University
+123,GCF_050320195.1,yes,no,139,GCF_050320195.1,Complete Genome,2,490f,Thailand,Southeast Asia,Thailand: Ubon Ratchathani,1989-10,Homo sapiens,Melioidosis patient - Sputum,University of Florida College of Veterinary Medicine
+124,GCF_051560065.1,yes,yes,122,GCF_051560065.1,Complete Genome,2,TSV268_S,Australia,Oceania,Australia: Queensland,2016,Homo sapiens,,"University of Tehcnology, Sydney"
+125,GCF_051560085.1,yes,yes,123,GCF_051560085.1,Complete Genome,2,TSV270_S,Australia,Oceania,Australia: Queensland,2017,Homo sapiens,,"University of Tehcnology, Sydney"
+126,GCF_051560105.1,yes,yes,32,GCF_051560105.1,Complete Genome,2,TSV287_S,Australia,Oceania,Australia: Queensland,2018,Homo sapiens,,"University of Tehcnology, Sydney"
+127,GCF_051560125.1,yes,yes,90,GCF_051560125.1,Complete Genome,3,TSV140_S,Australia,Oceania,Australia: Queensland,2004,Homo sapiens,,"University of Tehcnology, Sydney"
+128,GCF_051560145.1,yes,yes,33,GCF_051560145.1,Complete Genome,2,TSV82_R,Australia,Oceania,Australia: Queensland,2000,Homo sapiens,,"University of Tehcnology, Sydney"
+129,GCF_052854005.1,yes,yes,133,GCF_052854005.1,Complete Genome,2,Bp30,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+130,GCF_052854015.1,yes,yes,110,GCF_052854015.1,Complete Genome,2,Bp29,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+131,GCF_052854305.1,yes,yes,113,GCF_052854305.1,Complete Genome,3,Bp26,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+132,GCF_052854315.1,yes,yes,111,GCF_052854315.1,Complete Genome,2,Bp27,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+133,GCF_052854605.1,yes,yes,137,GCF_052854605.1,Complete Genome,2,Bp25,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+134,GCF_052854895.1,yes,no,75,GCF_052854895.1,Complete Genome,2,Bp22,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+135,GCF_052855305.1,yes,yes,66,GCF_052855305.1,Complete Genome,2,Bp19,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+136,GCF_052855605.1,yes,yes,103,GCF_052855605.1,Complete Genome,2,Bp17,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+137,GCF_052855615.1,yes,yes,100,GCF_052855615.1,Complete Genome,2,Bp16,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+138,GCF_052856205.1,yes,yes,101,GCF_052856205.1,Complete Genome,2,Bp14,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+139,GCF_052857015.1,yes,no,102,GCF_052857015.1,Complete Genome,2,Bp13,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+140,GCF_052857225.1,yes,yes,104,GCF_052857225.1,Complete Genome,2,Bp11,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+141,GCF_052857935.1,yes,yes,53,GCF_052857935.1,Complete Genome,2,Bp06,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+142,GCF_052858685.1,yes,no,54,GCF_052858685.1,Complete Genome,2,Bp02,Viet Nam,Southeast Asia,Viet Nam,2017-08-21,,enviroment (soil),Medical University of Graz
+143,GCF_965199385.1,yes,yes,82,GCF_965199385.1,Complete Genome,2,21-7286_1 R#1,New Caledonia,Oceania,New Caledonia,2021-04-19,Homo sapiens,Digestive abscess,"Bacterial Zoonosis Unit, Animal Health Laboratory, Anses"
+144,GCF_965199405.1,yes,no,83,GCF_965199405.1,Complete Genome,2,21-7286_6 R#1,New Caledonia,Oceania,New Caledonia,2021-05-11,Homo sapiens,Blood culture,"Bacterial Zoonosis Unit, Animal Health Laboratory, Anses"
+145,GCF_965199435.1,yes,no,81,GCF_965199435.1,Complete Genome,2,21-7286_5 R#1,New Caledonia,Oceania,New Caledonia,2021-04-19,Homo sapiens,urine,"Bacterial Zoonosis Unit, Animal Health Laboratory, Anses"
+146,GCF_965199625.1,yes,no,84,GCF_965199625.1,Complete Genome,2,21-7286_8 R#1,New Caledonia,Oceania,New Caledonia,2021-08-09,Homo sapiens,Abcess,"Bacterial Zoonosis Unit, Animal Health Laboratory, Anses"
+147,GCF_965199835.1,yes,yes,86,GCF_965199835.1,Complete Genome,2,22-9817_4 R#2,New Caledonia,Oceania,New Caledonia,2022-02-18,Homo sapiens,Blood culture,"Bacterial Zoonosis Unit, Animal Health Laboratory, Anses"
+148,GCF_965199925.1,yes,yes,29,GCF_965199925.1,Complete Genome,2,22-9817_3 R#1,New Caledonia,Oceania,New Caledonia,2022-03-03,Homo sapiens,Blood culture,"Bacterial Zoonosis Unit, Animal Health Laboratory, Anses"
+149,GCF_965201125.1,yes,yes,87,GCF_965201125.1,Complete Genome,2,22-9817_5 R#1,New Caledonia,Oceania,New Caledonia,2022-05-12,Cat,bronchoalveolar lavage,"Bacterial Zoonosis Unit, Animal Health Laboratory, Anses"
+150,GCF_965202565.1,yes,no,88,GCF_965202565.1,Complete Genome,2,21-7286_4 R#1,New Caledonia,Oceania,New Caledonia,2021-04-15,Homo sapiens,Blood culture,"Bacterial Zoonosis Unit, Animal Health Laboratory, Anses"
+151,GCF_980295165.1,yes,yes,70,GCF_980295165.1,Complete Genome,2,IHUMIBP1,Thailand,Southeast Asia,Thailand,2024,Homo sapiens,blood,IHU - Mediterranee Infection
+152,GCF_980300905.1,yes,yes,4,GCF_980300905.1,Complete Genome,2,IHUMIBP2-2,Madagascar,Africa,Madagascar,2025,Homo sapiens,blood,IHU - Mediterranee Infection
+153,GCF_980300965.1,yes,yes,151,GCF_980300965.1,Complete Genome,2,IHUMIBP3,Thailand,Southeast Asia,Thailand,2019,Homo sapiens,blood,IHU - Mediterranee Infection
+154,GCA_965199775.1,no,no,86,GCF_965199835.1,Complete Genome,2,22-9817_4 R#1,,,,,,,
+155,GCF_000520895.1,no,no,152,GCF_000511915.1,Complete Genome,2,MSHR511,,,,,,,
+156,GCF_000521645.1,no,no,152,GCF_000511915.1,Complete Genome,2,MSHR146,,,,,,,
+157,GCF_000583835.1,no,no,42,GCF_000439695.1,Complete Genome,2,MSHR520,,,,,,,
+158,GCF_000756065.1,no,no,36,GCF_000755965.1,Complete Genome,2,MSHR5855,,,,,,,
+159,GCF_000756085.1,no,no,114,GCF_000260515.1,Complete Genome,2,BGR,,,,,,,
+160,GCF_000756105.1,no,no,49,GCF_000182585.2,Chromosome,2,MSHR346,,,,,,,
+161,GCF_000756125.1,no,no,51,GCF_000015925.1,Complete Genome,2,Mahidol-1106a,,,,,,,
+162,GCF_000756145.1,no,no,51,GCF_000015925.1,Complete Genome,2,1106a,,,,,,,
+163,GCF_000763555.1,no,no,91,GCF_000012785.1,Chromosome,2,BGK,,,,,,,
+164,GCF_000770535.1,no,no,121,GCF_000770455.1,Complete Genome,2,A79A,,,,,,,
+165,GCF_000959125.1,no,no,114,GCF_000260515.1,Complete Genome,2,1026b,,,,,,,
+166,GCF_000959145.1,no,no,71,GCF_000755825.1,Complete Genome,2,406e,,,,,,,
+167,GCF_000959285.1,no,no,138,GCF_000011545.1,Complete Genome,2,K96243,,,,,,,
+168,GCF_000959305.1,no,no,31,GCF_000015905.1,Complete Genome,2,MSHR668,,,,,,,
+169,GCF_001277895.1,no,no,117,GCF_001277875.1,Complete Genome,2,vgh16W,,,,,,,
+170,GCF_001695735.1,no,no,116,GCF_001695715.1,Complete Genome,2,MS,,,,,,,
+171,GCF_001887555.1,no,no,36,GCF_000755965.1,Complete Genome,2,Burk178-Type1,,,,,,,
+172,GCF_001887575.1,no,no,36,GCF_000755965.1,Complete Genome,2,Burk178-Type2,,,,,,,
+173,GCF_001974745.1,no,no,124,GCF_001975065.1,Chromosome,3,MSHR6522,,,,,,,
+174,GCF_001975105.1,no,no,120,GCF_001975085.1,Complete Genome,2,MSHR5864,,,,,,,
+175,GCF_001975125.1,no,no,41,GCF_000755765.1,Complete Genome,2,MSHR4083,,,,,,,
+176,GCF_001975145.1,no,no,41,GCF_000755765.1,Complete Genome,2,MSHR3763,,,,,,,
+177,GCF_002110985.1,no,no,10,GCF_002111025.1,Chromosome,2,2011756296,,,,,,,
+178,GCF_002111085.1,no,no,16,GCF_000959265.1,Complete Genome,2,2002721184,,,,,,,
+179,GCF_002111205.1,no,no,21,GCF_002111105.1,Complete Genome,2,2013746777,,,,,,,
+180,GCF_002111245.1,no,no,5,GCF_002111005.1,Complete Genome,2,2013746877,,,,,,,
+181,GCF_002111265.1,no,no,10,GCF_002111025.1,Complete Genome,2,2013833057,,,,,,,
+182,GCF_002843645.1,no,no,50,GCF_000756165.1,Complete Genome,2,MSHR1435,,,,,,,
+183,GCF_003546995.3,no,no,64,GCF_030297335.1,Chromosome,2,H10,,,,,,,
+184,GCF_008728275.1,no,no,109,GCF_008728255.1,Complete Genome,2,Yap7,,,,,,,
+185,GCF_008728295.1,no,no,109,GCF_008728255.1,Complete Genome,2,Yap5,,,,,,,
+186,GCF_008728315.1,no,no,109,GCF_008728255.1,Complete Genome,2,Yap4,,,,,,,
+187,GCF_008728335.1,no,no,109,GCF_008728255.1,Complete Genome,2,Yap3a,,,,,,,
+188,GCF_008728355.1,no,no,109,GCF_008728255.1,Complete Genome,2,Yap2a,,,,,,,
+189,GCF_008728375.1,no,no,109,GCF_008728255.1,Complete Genome,2,Yap1,,,,,,,
+190,GCF_009749345.1,no,no,121,GCF_000770455.1,Complete Genome,2,B03,,,,,,,
+191,GCF_017378355.1,no,no,127,GCF_017378195.1,Complete Genome,2,VBP21885,,,,,,,
+192,GCF_018228525.1,no,no,96,GCF_018228385.1,Complete Genome,3,N2,,,,,,,
+193,GCF_018228545.1,no,no,99,GCF_018228345.1,Complete Genome,3,AW9,,,,,,,
+194,GCF_018228585.1,no,no,96,GCF_018228385.1,Complete Genome,3,AW44,,,,,,,
+195,GCF_018228605.1,no,no,96,GCF_018228385.1,Complete Genome,3,AW17-22,,,,,,,
+196,GCF_018771365.1,no,no,132,GCF_017378155.1,Complete Genome,4,VBP21822,,,,,,,
+197,GCF_019843765.1,no,no,96,GCF_018228385.1,Chromosome,6,AW21,,,,,,,
+198,GCF_026315005.1,no,no,50,GCF_000756165.1,Complete Genome,2,MSHR7744,,,,,,,
+199,GCF_026315025.1,no,no,50,GCF_000756165.1,Complete Genome,2,MSHR1713,,,,,,,
+200,GCF_026315045.1,no,no,50,GCF_000756165.1,Complete Genome,2,MSHR1464,,,,,,,
+201,GCF_028201395.1,no,no,105,GCF_001980585.2,Complete Genome,2,MSHR5087,,,,,,,
+202,GCF_030297255.1,no,no,98,GCF_030297195.1,Complete Genome,2,GTC3P0254T,,,,,,,
+203,GCF_030297315.1,no,no,97,GCF_018228565.1,Complete Genome,3,KM376,,,,,,,
+204,GCF_030297355.1,no,no,98,GCF_030297195.1,Complete Genome,2,KM391,,,,,,,
+205,GCF_038447785.1,no,no,1,GCF_038447715.1,Chromosome,2,SiteD-1A,,,,,,,
+206,GCF_038983225.1,no,no,68,GCF_038983115.1,Complete Genome,2,SCBP001,,,,,,,
+207,GCF_052854615.1,no,no,137,GCF_052854605.1,Complete Genome,2,Bp24,,,,,,,
+208,GCF_052854885.1,no,no,137,GCF_052854605.1,Complete Genome,2,Bp23,,,,,,,
+209,GCF_052855315.1,no,no,66,GCF_052855305.1,Complete Genome,2,Bp18,,,,,,,
+210,GCF_052855985.1,no,no,100,GCF_052855615.1,Complete Genome,2,Bp15,,,,,,,
+211,GCF_052858145.1,no,no,53,GCF_052857935.1,Complete Genome,2,Bp05,,,,,,,
+212,GCF_052858755.1,no,no,54,GCF_052858685.1,Complete Genome,2,Bp01,,,,,,,
+213,GCF_062092484.1,no,no,76,GCF_004842085.1,Complete Genome,2,HNBP001,,,,,,,
+214,GCF_902141795.1,no,no,57,GCF_003547035.1,Complete Genome,2,UKMD286,,,,,,,
+215,GCF_902141805.1,no,no,64,GCF_030297335.1,Chromosome,2,UKMH10,,,,,,,
+216,GCF_902141815.1,no,no,60,GCF_003547015.1,Complete Genome,2,UKMR15,,,,,,,
+217,GCF_902141835.1,no,no,58,GCF_003547055.1,Complete Genome,2,UKMPMC2000,,,,,,,
+218,GCF_965199395.1,no,no,82,GCF_965199385.1,Complete Genome,2,21-07286_3 R#1,,,,,,,
+219,GCF_965199425.1,no,no,82,GCF_965199385.1,Complete Genome,2,21-7286_3 R#2.1,,,,,,,
+220,GCF_965199445.1,no,no,82,GCF_965199385.1,Complete Genome,2,21-7286_3 R#2.2,,,,,,,
+221,GCF_965199455.1,no,no,81,GCF_965199435.1,Complete Genome,2,21-7286_5 R#2,,,,,,,
+222,GCF_965199515.1,no,no,81,GCF_965199435.1,Complete Genome,2,21-7286_9 R#1,,,,,,,
+223,GCF_965199545.1,no,no,82,GCF_965199385.1,Complete Genome,2,22-9817_2 R#1,,,,,,,
+224,GCF_965211575.1,no,no,82,GCF_965199385.1,Complete Genome,2,21-7286_2 R#1,,,,,,,
+225,GCF_965211595.1,no,no,81,GCF_965199435.1,Complete Genome,2,22-9817_1 R#1,,,,,,,
+226,GCF_980300355.1,no,no,58,GCF_003547055.1,Complete Genome,2,IHUMIBP4,,,,,,,
+227,GCF_980300945.1,no,no,4,GCF_980300905.1,Complete Genome,2,IHUMIBP2-1,,,,,,,
