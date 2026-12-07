@@ -5,7 +5,7 @@ Code and tables for a descriptive study of how anti-phage defense systems are ca
 All results are computational predictions. Nothing here was tested in the laboratory.
 
 * **Manuscript:** in preparation
-* **Archive (Zenodo DOI): 10.5281/zenodo.24947726
+* **Archive (Zenodo DOI): https://doi.org/10.5281/zenodo.24947726
 * **Author:** Mohammad Motahar Hossain Ayon, BRAC University, Dhaka, Bangladesh
 
 \---
