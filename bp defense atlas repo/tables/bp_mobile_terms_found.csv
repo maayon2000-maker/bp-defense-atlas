@@ -1,0 +1,93 @@
+"mclass","desc","n"
+"Transposase / IS","Transposase",2298
+"Transposase / IS","IS1 transposase",537
+"Conjugation / relaxase","P-type conjugative transfer protein VirB9",317
+"Conjugation / relaxase","Toxin co-regulated pilus biosynthesis protein Q; Conjugal transfer protein TrbH",292
+"Integrase / recombinase","Resolvase, N terminal domain",195
+"Integrase / recombinase","Excisionase from transposon Tn916",158
+"Conjugation / relaxase","Uncharacterized conserved protein YbaP, TraB family",155
+"Integrase / recombinase","Site-specific recombinase",153
+"Conjugation / relaxase","TRAM domain",152
+"Conjugation / relaxase","TRAP transporter solute receptor, TAXI family",152
+"Conjugation / relaxase","type IV conjugative transfer system protein TraE",125
+"Integrase / recombinase","Phage integrase protein",80
+"Conjugation / relaxase","MobC-like protein",65
+"Conjugation / relaxase","integrating conjugative element, PFGI_1 class, ParB family protein",63
+"Transposase / IS","Transposase and inactivated derivatives, IS30 family",59
+"Integrase / recombinase","Putative excisionase (DUF1233)",40
+"Conjugation / relaxase","T-DNA border endonuclease VirD1",31
+"Integrase / recombinase","Integrase core domain",31
+"Conjugation / relaxase","Tigrvirus	NA	NA	PF19514;TIGR04563;COG4877	MobC-like protein",30
+"Conjugation / relaxase","Relaxase/Mobilisation nuclease domain",27
+"Integrase / recombinase","Caudoviricetes	NA	NA	PF00239;K14060;COG1961	Resolvase, N terminal domain",27
+"Transposase / IS","Transposase Tn5 dimerisation domain",26
+"Integrase / recombinase","Site-specific DNA recombinase related to the DNA invertase Pin",24
+"Transposase / IS","Caudoviricetes	NA	NA	PF08822;COG2826;TIGR00721	Transposase and inactivated derivatives, IS30 family",24
+"Conjugation / relaxase","Caudoviricetes	NA	NA	TIGR03764;COG1475	integrating conjugative element, PFGI_1 class, ParB family protein",22
+"Integrase / recombinase","Predicted site-specific integrase-resolvase",22
+"Conjugation / relaxase","P-type conjugative transfer protein TrbJ",21
+"Conjugation / relaxase","Type IV secretory pathway, VirB6 components",19
+"Transposase / IS","Transposase and inactivated derivatives",17
+"Conjugation / relaxase","Type IV secretory pathway, TrbD component",16
+"Conjugation / relaxase","Type IV secretory pathway, TrbF components",16
+"Conjugation / relaxase","Type IV secretory pathway, VirD4 component, TraG/TraD family ATPase",16
+"Conjugation / relaxase","Conjugal transfer/entry exclusion protein",15
+"Conjugation / relaxase","type IV secretion/conjugal transfer ATPase, VirB4 family",15
+"Conjugation / relaxase","TraH_2",14
+"Conjugation / relaxase","Type IV secretory pathway, TrbL components",14
+"Conjugation / relaxase","conjugative coupling factor TraD, TOL family",14
+"Conjugation / relaxase","integrating conjugative element membrane protein, PFL_4697 family",14
+"Conjugation / relaxase","Type IV secretory pathway, VirB2 components (pilins)",13
+"Conjugation / relaxase","Putative helicase; Putative conjugal transfer nickase/helicase TraI C-term",12
+"Conjugation / relaxase","Type IV secretory pathway, VirB10 components",10
+"Conjugation / relaxase","Type IV secretory pathway, protease TraF",10
+"Conjugation / relaxase","integrating conjugative element protein, PFL_4669 family",10
+"Transposase / IS","NA	NA	NA	COG3666;K07487	Transposase",10
+"Conjugation / relaxase","Type IV secretory pathway, VirD2 components (relaxase)",9
+"Conjugation / relaxase","conjugative transfer region protein, TIGR03748 family",9
+"Conjugation / relaxase","integrating conjugative element protein, PFL_4693 family",9
+"Conjugation / relaxase","P-type DNA transfer protein VirB5",8
+"Conjugation / relaxase","TraK protein",8
+"Conjugation / relaxase","conjugative transfer ATPase, PFL_4706 family",8
+"Conjugation / relaxase","conjugative transfer region lipoprotein, TIGR03751 family",8
+"Conjugation / relaxase","conjugative transfer region protein, TIGR03750 family",8
+"Conjugation / relaxase","integrating conjugative element membrane protein, PFL_4702 family",8
+"Conjugation / relaxase","integrating conjugative element protein, PFL_4695 family",8
+"Conjugation / relaxase","integrating conjugative element protein, PFL_4701 family",8
+"Conjugation / relaxase","integrating conjugative element protein, PFL_4703 family",8
+"Conjugation / relaxase","integrating conjugative element protein, PFL_4710 family",8
+"Conjugation / relaxase","integrative conjugative element protein, RAQPRD family",8
+"Integrase / recombinase","Caudoviricetes	NA	NA	PF04708;COG1961;K21528	Site-specific DNA recombinase related to the DNA invertase Pin",7
+"Conjugation / relaxase","integrating conjugative element protein, PFL_4709 family",6
+"Conjugation / relaxase","TrbC/VIRB2 pilin",5
+"Conjugation / relaxase","Type IV secretory pathway, VirB3 components",5
+"Conjugation / relaxase","VirB8 protein",5
+"Conjugation / relaxase","entry exclusion lipoprotein TrbK",5
+"Integrase / recombinase","Phage integrase family",5
+"Conjugation / relaxase","P-type conjugative transfer protein TrbL",4
+"Transposase / IS","SRSO17 transposase",4
+"Conjugation / relaxase","MobA/MobL family",3
+"Conjugation / relaxase","Type IV secretion system proteins",3
+"Conjugation / relaxase","Bacterial conjugation TrbI-like protein",2
+"Conjugation / relaxase","Bacteroides conjugation system ATPase, TraG family",2
+"Conjugation / relaxase","MobA/VirD2-like, nuclease domain",2
+"Conjugation / relaxase","Prokaryotic dksA/traR C4-type zinc finger",2
+"Conjugation / relaxase","Tigrvirus phi52237	NA	NA	PF19514;TIGR04563;COG4877	MobC-like protein",2
+"Conjugation / relaxase","TrbM",2
+"Conjugation / relaxase","Type IV secretory system, conjugal DNA-protein transfer",2
+"Integrase / recombinase","Caudoviricetes	NA	NA	PF04708;PF13262;COG1961;K14060	Site-specific DNA recombinase related to the DNA invertase Pin",2
+"Integrase / recombinase","Caudoviricetes	NA	NA	PF06806;COG3311	Putative excisionase (DUF1233)",2
+"Integrase / recombinase","NA	NA	NA	PF06806;COG3311;TIGR02043	Putative excisionase (DUF1233)",2
+"Integrase / recombinase","Putative integrase",2
+"Integrase / recombinase","Roslyckyvirus ph08	NA	NA	PF06806;COG3311;TIGR01764	Putative excisionase (DUF1233)",2
+"Conjugation / relaxase","NA	MOBP1	NA	PF03432	Relaxase/Mobilisation nuclease domain",1
+"Conjugation / relaxase","NA	NA	NA	PF01258;COG4068	Prokaryotic dksA/traR C4-type zinc finger",1
+"Conjugation / relaxase","NA	T_virB3	NA	PF05101;COG5268	Type IV secretory pathway, TrbD component",1
+"Conjugation / relaxase","NA	T_virB5	NA	PF13605;TIGR02780;COG5314;K20266	P-type conjugative transfer protein TrbJ",1
+"Conjugation / relaxase","Putative conjugal transfer nickase/helicase TraI C-term",1
+"Integrase / recombinase","Integrase",1
+"Integrase / recombinase","NA	NA	NA	PF06806;COG3311;TIGR01764;K12113	Putative excisionase (DUF1233)",1
+"Integrase / recombinase","NA	NA	NA	PF12482	Phage integrase protein",1
+"Integrase / recombinase","integron integrase",1
+"Transposase / IS","Caudoviricetes	NA	NA	COG4584	Transposase",1
+"Transposase / IS","NA	NA	NA	PF07141;COG2963	Transposase and inactivated derivatives",1

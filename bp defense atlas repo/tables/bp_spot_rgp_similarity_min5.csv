@@ -1,0 +1,9 @@
+"Spot","comparison","n_pairs","median","q25","q75"
+"spot_1","Different lineages",2187,0.05,0.026,0.105
+"spot_1","Same lineage",894,0.144,0.083,0.205
+"spot_16","Different lineages",1167,0.077,0.037,0.111
+"spot_16","Same lineage",786,0.152,0.118,0.2
+"spot_28","Different lineages",2104,0.103,0.077,0.13
+"spot_28","Same lineage",1136,0.156,0.118,0.2
+"spot_29","Different lineages",2745,0.038,0,0.069
+"spot_29","Same lineage",1626,0.1,0.054,0.15
