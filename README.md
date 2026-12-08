@@ -110,7 +110,7 @@ Input and output names follow the header comment of each script. If a script wri
 
 ## 7\. Use of AI tools
 
-Claude (Anthropic; used through the claude.ai web app in 2026) was used to format and edit text to make it readable. The author ran all analyses, checked the outputs and is responsible for the content.
+Claude (Anthropic; used through the claude.ai web app in 2026) was used to format and edit text to make it readable. The first author ran all the analyses, checked the outputs and is responsible for the content.
 
 ## 8\. Licence and citation
 
