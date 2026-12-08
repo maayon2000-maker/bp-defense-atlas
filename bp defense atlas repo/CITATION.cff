@@ -1,11 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this code or these tables, please cite them as below."
-title: "bp-pseudomallei-defense-atlas: code and tables for an anti-phage defense system atlas of 153 Burkholderia pseudomallei genomes"
-version: 1.0.0
-date-released: 2026-12-07
-license: MIT
-repository-code: "https://github.com/maayon2000-maker/bp-pseudomallei-defense-atlas"
+message: "If you use this software or data, please cite it as below."
+title: "bp-defense-atlas"
+version: 1.0.1
+date-released: 2026-12-08
+doi: 10.5281/zenodo.24947725
+repository-code: "https://github.com/maayon2000-maker/bp-defense-atlas"
 authors:
-  - family-names: Ayon
-    given-names: Mohammad Motahar Hossain
-    affiliation: "BRAC University, Dhaka, Bangladesh"
+  - family-names: "Ayon"
+    given-names: "Mohammad Motahar Hossain"
+    orcid: "https://orcid.org/0009-0004-3115-7104"
+    affiliation: "Department of Microbiology, BRAC University, Dhaka, Bangladesh"
+  - family-names: "Bhattacharjee"
+    given-names: "Rupayan Parash"
+    affiliation: "Department of Microbiology, BRAC University, Dhaka, Bangladesh"
+  - family-names: "Siddique"
+    given-names: "Mahbubul Hasan"
+    orcid: "https://orcid.org/0000-0001-7462-6477"
+    affiliation: "Department of Microbiology, BRAC University, Dhaka, Bangladesh"
